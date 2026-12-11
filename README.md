@@ -1,17 +1,64 @@
-# travelmate
 
-A new Flutter project.
+# TravelMate 🌍
+
+TravelMate is a Flutter-based travel planning web application.
+
+## About the Project
+
+TravelMate is developed using Flutter and Dart. The project is designed to provide a web-based travel planning experience.
+
+## Technologies Used
+
+- Flutter
+- Dart
+- HTML / CSS (Flutter Web output)
+- Git and GitHub
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+### Prerequisites
 
-A few resources to get you started if this is your first Flutter project:
+- Flutter SDK
+- Dart SDK
+- Visual Studio Code
+- Google Chrome
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+### Run Locally
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Clone the repository:
+
+```bash
+git clone https://github.com/jaswanth-web35/TravelMate.git
+```
+
+Open the project:
+
+```bash
+cd TravelMate
+```
+
+Install dependencies:
+
+```bash
+flutter pub get
+```
+
+Run the application:
+
+```bash
+flutter run -d chrome
+```
+
+## Project Repository
+
+[GitHub - TravelMate](https://github.com/jaswanth-web35/TravelMate)
+
+## Developer
+
+**Jaswanth Muppanamenu**
+
+B.Tech Information Technology
+
+---
+
+Made with Flutter 💙
